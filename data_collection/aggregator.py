@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 """
 Combined GPS + Sensor Aggregator (Python 3)
 -------------------------------------------
@@ -17,7 +17,7 @@ from datetime import datetime
 # Server Config
 GPS_PORT = 5001      # Pixhawk / DroneKit data
 SENSOR_PORT = 5000      # ESP32 sensor data
-LOG_FILE = f'{datetime.now().strftime("%Y%m%d_%H%M%S")}.csv'
+LOG_FILE = f'./data_collection/data/{datetime.now().strftime("%Y%m%d_%H%M%S")}.csv'
 
 # Latest data storage
 latest_data = {

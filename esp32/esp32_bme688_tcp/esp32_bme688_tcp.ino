@@ -9,13 +9,16 @@
 // const char* password = "hush1234";
 
 // WiFi credentials
-const char* ssid     = "AMD Old";
-const char* password = "norton2010";
+// const char* ssid     = "AMD Old";
+// const char* password = "norton2010";
+
+const char* ssid     = "STL";
+const char* password = "bangladesh";
 
 
 // Server details
 // const char* host = "192.168.43.100";   // Change to your server IP
-const char* host = "192.168.0.113";
+const char* host = "192.168.0.125";
 const uint16_t port = 5000;
 
 // NTP server details
@@ -31,7 +34,7 @@ WiFiClient client;
 void setup() {
   Serial.begin(115200);
 
-  Wire.begin(5, 4);
+  Wire.begin(5, 4); // connection for 
 
   // Connect WiFi
   Serial.printf("Connecting to %s ", ssid);
